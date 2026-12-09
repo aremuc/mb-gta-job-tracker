@@ -7,64 +7,20 @@
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 9.5,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "seconds": 7.7,
+    "checked_at": "2026-12-08T19:17:34-05:00"
   },
   {
     "source": "JobSpy: office coordinator / Mississauga, ON",
-    "status": "degraded",
-    "count": 20,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
-    "warnings": {},
-    "seconds": 0.3,
-    "checked_at": "2026-12-07T22:09:25-05:00"
-  },
-  {
-    "source": "JobSpy: records clerk / Mississauga, ON",
-    "status": "degraded",
-    "count": 30,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
-    "warnings": {},
-    "seconds": 6.6,
-    "checked_at": "2026-12-07T22:09:25-05:00"
-  },
-  {
-    "source": "JobSpy: document management / Toronto, ON",
-    "status": "degraded",
-    "count": 20,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
-    "warnings": {},
-    "seconds": 0.9,
-    "checked_at": "2026-12-07T22:09:25-05:00"
-  },
-  {
-    "source": "JobSpy: communications assistant / Toronto, ON",
-    "status": "degraded",
-    "count": 10,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
-    "warnings": {},
-    "seconds": 0.3,
-    "checked_at": "2026-12-07T22:09:25-05:00"
-  },
-  {
-    "source": "JobSpy: legal assistant / Brampton, ON",
     "status": "ok",
     "count": 40,
     "errors": {},
     "warnings": {},
-    "seconds": 13.9,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "seconds": 11.9,
+    "checked_at": "2026-12-08T19:17:34-05:00"
   },
   {
-    "source": "JobSpy: program assistant / Toronto, ON",
+    "source": "JobSpy: records clerk / Mississauga, ON",
     "status": "degraded",
     "count": 20,
     "errors": {
@@ -72,69 +28,109 @@
     },
     "warnings": {},
     "seconds": 0.5,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "checked_at": "2026-12-08T19:17:34-05:00"
   },
   {
-    "source": "JobSpy: customer service representative / Mississauga, ON",
+    "source": "JobSpy: document management / Toronto, ON",
     "status": "ok",
     "count": 40,
     "errors": {},
     "warnings": {},
-    "seconds": 8.4,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "seconds": 10.5,
+    "checked_at": "2026-12-08T19:17:34-05:00"
   },
   {
-    "source": "JobSpy: client services representative / Ontario, Canada",
-    "status": "degraded",
-    "count": 6,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
-    "warnings": {
-      "linkedin": [
-        "is_remote isn't supported, ignoring it"
-      ]
-    },
-    "seconds": 0.2,
-    "checked_at": "2026-12-07T22:09:25-05:00"
-  },
-  {
-    "source": "JobSpy: administrative assistant / Ontario, Canada",
+    "source": "JobSpy: communications assistant / Toronto, ON",
     "status": "degraded",
     "count": 11,
     "errors": {
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
+    "warnings": {},
+    "seconds": 0.2,
+    "checked_at": "2026-12-08T19:17:34-05:00"
+  },
+  {
+    "source": "JobSpy: legal assistant / Brampton, ON",
+    "status": "ok",
+    "count": 40,
+    "errors": {},
+    "warnings": {},
+    "seconds": 9.9,
+    "checked_at": "2026-12-08T19:17:34-05:00"
+  },
+  {
+    "source": "JobSpy: program assistant / Toronto, ON",
+    "status": "ok",
+    "count": 40,
+    "errors": {},
+    "warnings": {},
+    "seconds": 10.7,
+    "checked_at": "2026-12-08T19:17:34-05:00"
+  },
+  {
+    "source": "JobSpy: customer service representative / Mississauga, ON",
+    "status": "degraded",
+    "count": 20,
+    "errors": {
+      "linkedin": "response status code 429 (blocked: use a proxy)"
+    },
+    "warnings": {},
+    "seconds": 0.4,
+    "checked_at": "2026-12-08T19:17:34-05:00"
+  },
+  {
+    "source": "JobSpy: client services representative / Ontario, Canada",
+    "status": "degraded",
+    "count": 16,
+    "errors": {
+      "linkedin": "response status code 429 (blocked: use a proxy)"
+    },
     "warnings": {
       "linkedin": [
         "is_remote isn't supported, ignoring it"
       ]
     },
-    "seconds": 6.8,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "seconds": 9.9,
+    "checked_at": "2026-12-08T19:17:34-05:00"
+  },
+  {
+    "source": "JobSpy: administrative assistant / Ontario, Canada",
+    "status": "degraded",
+    "count": 10,
+    "errors": {
+      "linkedin": "response status code 429 (blocked: use a proxy)"
+    },
+    "warnings": {
+      "linkedin": [
+        "is_remote isn't supported, ignoring it"
+      ]
+    },
+    "seconds": 8.0,
+    "checked_at": "2026-12-08T19:17:34-05:00"
   },
   {
     "source": "SmartRecruiters: WilliamOslerHealthSystem1",
     "status": "ok",
     "count": 0,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "checked_at": "2026-12-08T19:17:34-05:00"
   },
   {
     "source": "SmartRecruiters: HaltonHealthcare1",
     "status": "ok",
-    "count": 5,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "count": 7,
+    "checked_at": "2026-12-08T19:17:34-05:00"
   },
   {
     "source": "City of Mississauga",
     "status": "ok",
     "count": 0,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "checked_at": "2026-12-08T19:17:34-05:00"
   },
   {
     "source": "University of Toronto",
     "status": "ok",
-    "count": 10,
-    "checked_at": "2026-12-07T22:09:25-05:00"
+    "count": 7,
+    "checked_at": "2026-12-08T19:17:34-05:00"
   }
 ]
