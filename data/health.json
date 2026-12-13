@@ -2,13 +2,13 @@
   {
     "source": "JobSpy: administrative assistant / Brampton, ON",
     "status": "degraded",
-    "count": 30,
+    "count": 20,
     "errors": {
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 7.7,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 0.5,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: office coordinator / Mississauga, ON",
@@ -16,8 +16,8 @@
     "count": 40,
     "errors": {},
     "warnings": {},
-    "seconds": 9.7,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 7.2,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: records clerk / Mississauga, ON",
@@ -27,8 +27,8 @@
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 0.2,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 0.3,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: document management / Toronto, ON",
@@ -38,19 +38,17 @@
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 0.6,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 0.5,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: communications assistant / Toronto, ON",
-    "status": "degraded",
-    "count": 18,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
+    "status": "ok",
+    "count": 28,
+    "errors": {},
     "warnings": {},
-    "seconds": 9.1,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 7.7,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: legal assistant / Brampton, ON",
@@ -60,8 +58,8 @@
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 0.2,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 0.3,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: program assistant / Toronto, ON",
@@ -71,19 +69,19 @@
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 0.4,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 0.5,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: customer service representative / Mississauga, ON",
     "status": "degraded",
-    "count": 30,
+    "count": 20,
     "errors": {
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 8.7,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 0.4,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: client services representative / Ontario, Canada",
@@ -97,13 +95,13 @@
         "is_remote isn't supported, ignoring it"
       ]
     },
-    "seconds": 11.0,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 8.6,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "JobSpy: administrative assistant / Ontario, Canada",
     "status": "degraded",
-    "count": 12,
+    "count": 2,
     "errors": {
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
@@ -112,31 +110,31 @@
         "is_remote isn't supported, ignoring it"
       ]
     },
-    "seconds": 7.7,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "seconds": 0.2,
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "SmartRecruiters: WilliamOslerHealthSystem1",
     "status": "ok",
     "count": 0,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "SmartRecruiters: HaltonHealthcare1",
     "status": "ok",
     "count": 5,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "City of Mississauga",
     "status": "ok",
     "count": 0,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "checked_at": "2026-12-13T00:21:35-05:00"
   },
   {
     "source": "University of Toronto",
     "status": "ok",
     "count": 6,
-    "checked_at": "2026-12-12T01:44:04-05:00"
+    "checked_at": "2026-12-13T00:21:35-05:00"
   }
 ]
