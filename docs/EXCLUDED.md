@@ -1,6 +1,6 @@
 # Excluded
 
-[Home](../README.md) · Updated 2026-12-13T00:21:35-05:00
+[Home](../README.md) · Updated 2026-12-13T23:33:53-05:00
 
 | Role / employer | Location | Pay | Posted | Age | Status | Apply |
 |---|---|---|---|---|---|---|
