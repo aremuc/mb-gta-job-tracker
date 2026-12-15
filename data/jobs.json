@@ -4476,7 +4476,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-10-23T07:08:59-04:00",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-13T23:33:53-05:00"
@@ -4539,7 +4539,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-05T16:25:29-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4481168246 (Caused by ResponseError('too m",
     "last_checked": "2026-12-13T23:33:53-05:00"
@@ -4569,7 +4569,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-05T16:25:29-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -4661,7 +4661,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-10-23T07:08:59-04:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -4693,7 +4693,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-10-23T07:08:59-04:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -4755,7 +4755,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-05T16:25:29-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -4884,7 +4884,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -4977,7 +4977,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -5037,7 +5037,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -8102,14 +8102,14 @@
   },
   {
     "category": "Communications and marketing",
-    "tier": "Fallback",
-    "employment": "Temporary / contract / casual / part-time — check details",
+    "tier": "Review",
+    "employment": "Unspecified",
     "flags": [
       "Check required experience and software skills against your résumé",
-      "Fallback employment: renewal or conversion not assumed"
+      "Employment type not established"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Our Firm’s success is built on the unique skills, perspectives, experiences and values of each individual. Maintaining records of purchase orders, contracts, subscriptions, memberships and recurring vendor expenses, as required. The successful candidate must have the following education, experience and/or demonstrated skills: Post-secondary diploma or degree in business administration, marketing, communications, office administration or a related field, or an equivalent combination of education and experience. 3 years minimum of relevant administrative, executive-support, financial-administration or professional-services experience.",
+    "evidence": "",
     "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
     "id": "c3807ab95b4fad81",
     "title": "Business Development & Marketing Assistant",
@@ -8119,10 +8119,10 @@
     "urls": [
       "https://www.linkedin.com/jobs/view/4482709182"
     ],
-    "posted_date": "2026-11-19",
+    "posted_date": "2026-12-14",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-23T07:08:59-04:00",
-    "last_seen": "2026-11-25T17:42:21-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -10031,12 +10031,13 @@
     "urls": [
       "https://ca.indeed.com/viewjob?jk=6e7dbcff1cc54c90",
       "https://ca.indeed.com/viewjob?jk=785928227d104406",
+      "https://ca.indeed.com/viewjob?jk=94a878e623530c4a",
       "https://recruit.zoho.com/recruit/ViewJob.na"
     ],
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-12-14",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-24T12:54:23-04:00",
-    "last_seen": "2026-12-02T06:58:34-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -13068,7 +13069,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-27T14:54:54-04:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -14308,7 +14309,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-28T15:04:21-04:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -15338,7 +15339,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-28T15:04:21-04:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -18207,7 +18208,7 @@
     "posted_date": "2026-12-12",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-30T14:49:06-04:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -24251,7 +24252,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -24310,7 +24311,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -24370,7 +24371,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -24517,7 +24518,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -24611,7 +24612,7 @@
     "last_verified": "2026-11-04T15:31:16-05:00",
     "deadline": "2026-11-11",
     "employer_posted_date": "2026-11-03",
-    "verification_note": "Could not confirm a matching live posting and application route",
+    "verification_note": "Previously observed employer deadline has passed",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
   {
@@ -24701,7 +24702,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
     "missing_since": "2026-12-13"
@@ -24827,7 +24828,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -24979,7 +24980,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -25040,7 +25041,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -25163,7 +25164,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
     "missing_since": "2026-12-13"
@@ -25225,7 +25226,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-13T23:33:53-05:00"
@@ -25258,7 +25259,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -25288,7 +25289,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -25320,7 +25321,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4487298404 (Caused by ResponseError('too m",
     "last_checked": "2026-12-13T23:33:53-05:00"
@@ -25382,7 +25383,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4487042812 (Caused by ResponseError('too m",
     "last_checked": "2026-12-13T23:33:53-05:00"
@@ -25475,7 +25476,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -25604,7 +25605,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -25696,7 +25697,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-13T23:33:53-05:00"
@@ -25762,7 +25763,7 @@
     "last_verified": "2026-11-04T15:31:16-05:00",
     "deadline": "2026-11-13",
     "employer_posted_date": "2026-11-02",
-    "verification_note": "Could not confirm a matching live posting and application route",
+    "verification_note": "Previously observed employer deadline has passed",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
   {
@@ -25792,7 +25793,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
@@ -25827,7 +25828,7 @@
     "last_verified": "2026-11-04T15:31:16-05:00",
     "deadline": "2026-11-10",
     "employer_posted_date": "2026-10-29",
-    "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Customer-",
+    "verification_note": "Previously observed employer deadline has passed",
     "last_checked": "2026-12-13T23:33:53-05:00"
   },
   {
@@ -25857,7 +25858,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -25890,7 +25891,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -25982,7 +25983,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4487503857 (Caused by ResponseError('too m",
     "last_checked": "2026-12-13T23:33:53-05:00"
@@ -26012,7 +26013,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-04T15:31:16-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-13T23:33:53-05:00",
@@ -26234,7 +26235,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "missing_since": "2026-11-05",
     "verification_note": "HTTP 403",
     "last_checked": "2026-12-13T23:33:53-05:00"
@@ -35019,7 +35020,7 @@
     "posted_date": "2026-11-12",
     "posted_date_basis": "Employer release date",
     "first_seen": "2026-11-12T16:03:52-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "SmartRecruiters: HaltonHealthcare1"
     ],
@@ -36975,14 +36976,15 @@
   },
   {
     "category": "Administration",
-    "tier": "Priority",
-    "employment": "fulltime",
+    "tier": "Review",
+    "employment": "Unspecified",
     "flags": [
       "Check required experience and software skills against your résumé",
-      "Commute review: transit from Brampton not verified"
+      "Commute review: transit from Brampton not verified",
+      "Employment type not established"
     ],
-    "salary": "USD 38.50–45.00 / hourly",
-    "evidence": "Education and/or Experience 5+ years of administrative experience, including direct support to executives or a leadership team. Experience handling customer inquiries by phone and email in a business-to-business setting. Experience coordinating travel, expense reporting, and meeting logistics. Experience with order entry, service scheduling, or account coordination preferred.",
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
     "match_reason": "Title aligns with the administration search; requirements need individual review",
     "id": "7112093a8285ec0b",
     "title": "Administrative Assistant",
@@ -36995,7 +36997,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-14T13:50:10-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -41033,7 +41035,7 @@
     "posted_date": "2026-11-17",
     "posted_date_basis": "Employer release date",
     "first_seen": "2026-11-17T16:53:08-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "SmartRecruiters: HaltonHealthcare1"
     ],
@@ -45141,7 +45143,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-20T16:30:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -46816,7 +46818,7 @@
     "posted_date": "2026-12-12",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-22T15:27:25-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47559,7 +47561,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-23T20:14:16-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -56502,11 +56504,10 @@
     "employment": "Temporary / contract / casual / part-time — check details",
     "flags": [
       "Check required experience and software skills against your résumé",
-      "Language requirement: check whether French is mandatory",
       "Fallback employment: renewal or conversion not assumed"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Previous experience in the investment industry. Experience with systems and data for tracking / reporting on progress and improving processes. We welcome applications from all qualified individuals and will provide accommodation upon request for candidates participating in all aspects of the recruitment process, in accordance with applicable human rights and accessibility legislation. The hiring range for this position is $62,500 - $73,903. The final compensation offered will be based on the successful candidate’s knowledge, skills, education, training, experience, internal equity, and external market considerations.",
+    "evidence": "",
     "match_reason": "Title aligns with the client services search; requirements need individual review",
     "id": "615af7767b05ad6a",
     "title": "Member Services Coordinator (12 month contract)",
@@ -56519,7 +56520,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-03T11:02:46-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -57731,13 +57732,14 @@
   },
   {
     "category": "Administration",
-    "tier": "Priority",
-    "employment": "fulltime",
+    "tier": "Review",
+    "employment": "Unspecified",
     "flags": [
-      "Check required experience and software skills against your résumé"
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Salary: $26.14 to $32.67 per hour Permanent Full-Time To be considered for this role, you must have significant experience managing time and competing priorities within an extremely busy professional or healthcare environment, with the ability to adapt to the demands of a rapidly changing clinical setting. Previous surgical administrative experience, particularly in clinic coordination, OR scheduling, and referral management, will be considered a strong asset.",
+    "evidence": "",
     "match_reason": "Title aligns with the administration search; requirements need individual review",
     "id": "8c9edf09f8328133",
     "title": "Administrative Assistant II",
@@ -57750,7 +57752,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-04T16:37:11-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -61145,7 +61147,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-07T22:09:25-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -61175,7 +61177,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-07T22:09:25-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -61206,7 +61208,7 @@
     "posted_date": "2026-12-07",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-07T22:09:25-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "University of Toronto",
       "indeed"
@@ -61422,7 +61424,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -61512,7 +61514,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-11T01:47:07-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -61585,15 +61587,14 @@
   },
   {
     "category": "Administration",
-    "tier": "Review",
-    "employment": "Unspecified",
+    "tier": "Priority",
+    "employment": "fulltime",
     "flags": [
       "Check required experience and software skills against your résumé",
-      "Commute review: transit from Brampton not verified",
-      "Employment type not established"
+      "Commute review: transit from Brampton not verified"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "evidence": "Your Experience And Education You have at least 2+ years’ experience in a fast paced, customer driven environment, and have had experience in completing tasks simultaneously The base compensation range for this role is $34,000 to $56,000. This recognition is a milestone we’re thrilled to add to our collection of awards for both experienced and student talent experiences. At BDO, our people experience is guided by three core pillars—",
     "match_reason": "Title aligns with the administration search; requirements need individual review",
     "id": "ce998d7711c7325a",
     "title": "Receptionist, Administration",
@@ -61606,7 +61607,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -61639,7 +61640,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62071,7 +62072,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62103,7 +62104,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62321,7 +62322,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62442,7 +62443,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62472,7 +62473,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62569,7 +62570,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62700,7 +62701,7 @@
     "posted_date": "2026-12-08",
     "posted_date_basis": "Employer release date",
     "first_seen": "2026-12-08T19:17:34-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "SmartRecruiters: HaltonHealthcare1"
     ],
@@ -62730,7 +62731,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62791,7 +62792,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62821,7 +62822,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62852,7 +62853,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -62881,7 +62882,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63035,7 +63036,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63065,7 +63066,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63158,7 +63159,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63280,7 +63281,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63400,7 +63401,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63434,7 +63435,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63464,7 +63465,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63559,7 +63560,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -63584,14 +63585,16 @@
     "location": "Toronto, ON, Canada",
     "url": "https://jobs.utoronto.ca/job/Toronto-Departmental-and-Executive-Assistant-to-the-Director-ON/608813217",
     "urls": [
+      "https://ca.indeed.com/viewjob?jk=253170a71cf90402",
       "https://jobs.utoronto.ca/job/Toronto-Departmental-and-Executive-Assistant-to-the-Director-ON/608813217"
     ],
-    "posted_date": null,
+    "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-09T23:30:44-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
-      "University of Toronto"
+      "University of Toronto",
+      "indeed"
     ],
     "status": "Posting verified",
     "last_verified": "2026-12-09T23:30:44-05:00",
@@ -63683,7 +63686,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63712,7 +63715,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63800,7 +63803,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -63981,7 +63984,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -64110,7 +64113,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64144,7 +64147,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64174,7 +64177,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64237,7 +64240,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64267,7 +64270,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64299,7 +64302,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64362,7 +64365,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64514,7 +64517,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64669,7 +64672,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -64699,7 +64702,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -64822,7 +64825,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -64971,7 +64974,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -65214,7 +65217,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Employer release date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "SmartRecruiters: HaltonHealthcare1"
     ],
@@ -65243,7 +65246,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -65273,7 +65276,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-11T01:47:07-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -65304,7 +65307,7 @@
     "posted_date": "2026-12-12",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -65422,7 +65425,7 @@
     "posted_date": "2026-12-10",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -65545,7 +65548,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -65586,14 +65589,13 @@
   },
   {
     "category": "Programs and community",
-    "tier": "Review",
-    "employment": "Unspecified",
+    "tier": "Priority",
+    "employment": "fulltime",
     "flags": [
-      "Check required experience and software skills against your résumé",
-      "Employment type not established"
+      "Check required experience and software skills against your résumé"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "evidence": "Develop and implement strategies to enhance the overall employee workplace experience. Spearhead internal initiatives to optimize workplace experience, streamline processes, and improve operational efficiency. Drive compliance and continuity by managing vendor relationships and ensuring all contractual agreements are accurately maintained and organized. 2+ years of relevant experience in a professional services setting Approximate Compensation for this Role: $55,185 to $65,000 per annum",
     "match_reason": "Title aligns with the programs and community search; requirements need individual review",
     "id": "f9172f3c090c4adf",
     "title": "Office Operations Coordinator",
@@ -65606,7 +65608,7 @@
     "posted_date": "2026-12-12",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -65637,7 +65639,7 @@
     "posted_date": "2026-12-12",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -65648,14 +65650,13 @@
   },
   {
     "category": "Administration",
-    "tier": "Review",
-    "employment": "Unspecified",
+    "tier": "Priority",
+    "employment": "fulltime",
     "flags": [
-      "Check required experience and software skills against your résumé",
-      "Employment type not established"
+      "Check required experience and software skills against your résumé"
     ],
-    "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "salary": "CAD 60,000.00 / yearly",
+    "evidence": "Salary: $60,000 annualized + benefits You will play an integral part in creating an exceptional workplace and client experience while supporting office operations, executive assistants, events and special projects. Serve as the first point of contact for clients, executives and visitors, delivering a warm and professional experience. 2+ years of experience in office coordination, reception, administration or a high-touch client service environment.",
     "match_reason": "Title aligns with the administration search; requirements need individual review",
     "id": "4fc587719745dec8",
     "title": "Office Coordinator",
@@ -65668,7 +65669,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -65699,7 +65700,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -65731,7 +65732,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -65888,7 +65889,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -65919,7 +65920,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -65981,7 +65982,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66012,7 +66013,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66053,14 +66054,15 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "fulltime",
+    "employment": "Unspecified",
     "flags": [
       "Check required experience and software skills against your résumé",
       "Commute review: transit from Brampton not verified",
-      "Language requirement: check whether French is mandatory"
+      "Language requirement: check whether French is mandatory",
+      "Employment type not established"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "with previous customer service experience with the right balance of ambition, enthusiasm and personality. Qualifications Previous experience is an asset in any or all: order processing, the home building industry, inside/outside sales Job Type: Full-time, Permanent",
+    "evidence": "",
     "match_reason": "Title aligns with the client services search; requirements need individual review",
     "id": "9d92ec5c13d34d0a",
     "title": "Bilingual Customer Service Representative",
@@ -66073,7 +66075,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -66085,14 +66087,15 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "fulltime",
+    "employment": "Unspecified",
     "flags": [
       "Check required experience and software skills against your résumé",
       "Commute review: transit from Brampton not verified",
-      "Language requirement: check whether French is mandatory"
+      "Language requirement: check whether French is mandatory",
+      "Employment type not established"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "The Customer Service Representative (CSR) is essential to maintaining a world-class customer experience for WSA Canada business to business (b2b) customers. This role is critical in providing support to our customers as you action requests efficiently, professionally, and positively about our products and services while maintaining accurate records to drive a seamless customer experience. permanent full-time position. 2+ years of direct experience in a high-volume B2B (business to business) customer service capacity handling multiple inbound channels. Direct experience working in the health, health technology or products, or electronic product space",
+    "evidence": "",
     "match_reason": "Title aligns with the client services search; requirements need individual review",
     "id": "a2aa705ce89a5012",
     "title": "Customer Service Representative - Bilingual (French/English)",
@@ -66105,7 +66108,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-12T01:44:04-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -66166,7 +66169,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T00:21:35-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66198,7 +66201,7 @@
     "posted_date": "2026-12-13",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T00:21:35-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66229,7 +66232,7 @@
     "posted_date": "2026-12-12",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T00:21:35-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66259,7 +66262,7 @@
     "posted_date": "2026-12-13",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T00:21:35-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -66349,7 +66352,7 @@
     "posted_date": "2026-12-12",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T00:21:35-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66380,7 +66383,7 @@
     "posted_date": "2026-12-12",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T00:21:35-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66410,7 +66413,7 @@
     "posted_date": "2026-12-13",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T00:21:35-05:00",
-    "last_seen": "2026-12-13T00:21:35-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66501,7 +66504,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -66533,7 +66536,7 @@
     "posted_date": "2026-12-14",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66597,7 +66600,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66701,15 +66704,15 @@
   {
     "category": "Programs and community",
     "tier": "Review",
-    "employment": "fulltime",
+    "employment": "Unspecified",
     "flags": [
       "Check required experience and software skills against your résumé",
       "Remote claimed by source: confirm Ontario eligibility and office visits",
       "Commute review: transit from Brampton not verified",
-      "Language requirement: check whether French is mandatory"
+      "Employment type not established"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Full Time Remote We do this through strategic distribution models and patient support programs that are backed by powerful, integrated technology, a dedicated in-house creative agency, and experienced, cross-functional teams. Grade 12 education combined with 2 years of community college, secretarial and/or equivalent work-related experience providing office administration services Experience working with Patient Support Programs is an asset",
+    "evidence": "",
     "match_reason": "Title aligns with the programs and community search; requirements need individual review",
     "id": "7db688adcb241c44",
     "title": "Program Coordinator (Eastern Canada) - Remote",
@@ -66722,7 +66725,7 @@
     "posted_date": "2026-12-14",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -66755,7 +66758,7 @@
     "posted_date": "2026-12-14",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -66766,14 +66769,15 @@
   },
   {
     "category": "Programs and community",
-    "tier": "Priority",
-    "employment": "fulltime",
+    "tier": "Review",
+    "employment": "Unspecified",
     "flags": [
       "Check required experience and software skills against your résumé",
-      "Commute review: transit from Brampton not verified"
+      "Commute review: transit from Brampton not verified",
+      "Employment type not established"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "As a result, you will be part of a qualified and strategic team recognized widely for caring, excellence, integrity, inclusiveness and flexibility. $31.03 - $36.31 Contract < 1 Year Contract Duration: Skills & Qualifications",
+    "evidence": "",
     "match_reason": "Title aligns with the programs and community search; requirements need individual review",
     "id": "3dad9cb3bb805f4e",
     "title": "Integrated Program Assistant, Housing Services",
@@ -66786,7 +66790,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -66817,7 +66821,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -66849,7 +66853,7 @@
     "posted_date": "2026-12-13",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66883,7 +66887,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66914,7 +66918,7 @@
     "posted_date": "2026-12-09",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "indeed"
     ],
@@ -66955,13 +66959,14 @@
   },
   {
     "category": "Client services",
-    "tier": "Priority",
-    "employment": "fulltime",
+    "tier": "Review",
+    "employment": "Unspecified",
     "flags": [
-      "Check required experience and software skills against your résumé"
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Minimum High School Diploma, Customer Service experience an asset Microsoft Excel experience preferred Salary range of $50,000 to $52,500/year All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, status as a protected veteran or any other characteristic protected under applicable federal, state, or local law.",
+    "evidence": "",
     "match_reason": "Title aligns with the client services search; requirements need individual review",
     "id": "ab3ddaaf473b3bd2",
     "title": "Customer Service Representative",
@@ -66974,7 +66979,7 @@
     "posted_date": "2026-12-11",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-13T23:33:53-05:00",
-    "last_seen": "2026-12-13T23:33:53-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
     "sources": [
       "linkedin"
     ],
@@ -67044,5 +67049,1945 @@
     "last_verified": "2026-12-13T23:33:53-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-13T23:33:53-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 50,000.00–54,000.00 / yearly",
+    "evidence": "No prior experience or only minimal experience is needed—we provide comprehensive hands-on training and step-by-step guidance. Qualifications Experience:** No prior experience or little experience (0–1+ years) required; entry-level applicants, recent graduates, and career changers are encouraged to apply, with full training provided. Competitive Compensation:** $50,000 – $54,000/year base salary with structured onboarding and room to grow. Elevate Reach believes fresh ideas and strong teams flourish when people from diverse backgrounds, cultures, and lived experiences come together.",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "adcdeb6231f4dcc3",
+    "title": "Administrative Assistant",
+    "company": "Elevate Reach",
+    "location": "Etobicoke, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=e4552bc62f07975c",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=e4552bc62f07975c"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 56,000.00–62,000.00 / yearly",
+    "evidence": "Founded in 2008 and supporting over 300,000 residential units, we help property managers simplify day-to-day operations and elevate the resident experience. No prior experience or only minimal experience is needed—we provide full training and mentorship. Qualifications Experience:** No prior experience or little experience (0–1+ years) required; entry-level applicants, recent graduates, and career changers are welcome, with training provided. Competitive Compensation:** $56,000 – $62,000/year base salary (positioned slightly above the market for entry-level/low-experience administrative roles) plus an annual performance bonus.",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "dbc6a57712a0953d",
+    "title": "Administrative Assistant",
+    "company": "Property Vista Software Inc.",
+    "location": "Toronto, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=88550645d2a3a7e6",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=88550645d2a3a7e6"
+    ],
+    "posted_date": "2026-12-11",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Driving mentioned: check whether required or preferred",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 19.00–20.00 / hourly",
+    "evidence": "Request and coordinate quotations from material suppliers and subcontractors. Prepare and distribute purchase orders for subcontractors. Communicate with suppliers and subcontractors regarding orders, documentation and outstanding requests. Support communication between office personnel, site teams, suppliers and subcontractors. Qualifications and Requirements",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "19851932be479f0d",
+    "title": "Administrative Assistant - Construction",
+    "company": "MaximPro Construction",
+    "location": "Brampton, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=0f3036f613cd7563",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=0f3036f613cd7563"
+    ],
+    "posted_date": "2026-12-11",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified"
+    ],
+    "salary": "CAD 18.00–30.00 / hourly",
+    "evidence": "Location:** [Oakville, ON] | **Type:** Full-time | **Salary:** Competitive Preferred Qualifications Previous office experience (mortgage, banking, or financial services preferred) Experience with CRM or mortgage software (e.g., Filogix) is a plus Job Type: Full-time",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "d79785022f2d98cd",
+    "title": "Office Assistant",
+    "company": "Oak Financial",
+    "location": "Oakville, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=fe12a2ecf98b5145",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=fe12a2ecf98b5145"
+    ],
+    "posted_date": "2026-12-11",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Priority",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 38.00 / hourly",
+    "evidence": "Qualifications and Requirements 1 year to less than 2 years of relevant administrative or office experience. $38.00 per hour. Permanent, full-time employment. This position does not offer remote work.",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "db90ed7273b7a1f6",
+    "title": "School Administrative Assistant",
+    "company": "Al-Ameen Elementary School",
+    "location": "Brampton, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=f2206bbe8483bdfe",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=f2206bbe8483bdfe"
+    ],
+    "posted_date": "2026-12-09",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Full time (in office) Managing office contractors and vendors. Qualifications / Assets Minimum 1 year of related job experience.",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "acc5d4040b68d409",
+    "title": "Administrative Coordinator",
+    "company": "TITAN Haptics",
+    "location": "Mississauga, ON, Canada",
+    "url": "https://titanhaptics.com/careers/operations-and-hr/administrative-coordinator",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=840b5d65031c31ad",
+      "https://titanhaptics.com/careers/operations-and-hr/administrative-coordinator"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 50,000.00–55,000.00 / yearly",
+    "evidence": "Are you a highly organized, detail-loving professional looking for a meaningful contract where your work supports a dedicated team and growing company? This is a **full-time one year contract position starting mid to late January 2027.** You’ll work on-site, 9-5 pm, 4 days/week and depending on experience and comfort in the role, 1 day/week remotely. Sage or ERP software experience is a strong asset We value diversity and inclusion and encourage all qualified candidates to apply.",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "79649be59022dcde",
+    "title": "Administrative Coordinator & Customer Support",
+    "company": "Buchanan Global Ingredients",
+    "location": "Etobicoke, ON, Canada",
+    "url": "https://www.fitzii.com/job/101376",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=96eed29cc40fd38d",
+      "https://www.fitzii.com/job/101376"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "CAD 55,000.00–65,000.00 / yearly",
+    "evidence": "The salary range for this role is $55,000.00 to $65,000.00. Administering coordination between project teams (architects, consultants, clients, and contractors) Qualifications 3+ years previous office / administrative experience Knowledge/experience with Newforma, SharePoint, InDesign, MS Office , Bluebeam Studio and database software such as Newforma, Ebuilder, Procore, Aconex would be an asset",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "98bd2ec32c79e7bd",
+    "title": "Administrative Project Coordinator / Document Control",
+    "company": "Diamond Schmitt Architects",
+    "location": "Toronto, ON, Canada",
+    "url": "https://dsai.ca/careers",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=99f36b2243b70d7a",
+      "https://dsai.ca/careers"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Language requirement: check whether French is mandatory"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Toronto, ON | Hybrid | $68,000–$80,000 + Annual Bonus Salary: $68,000–$80,000 annually. Hybrid – 4 days in the office and 1 day working remotely. Maintain administrative records, contracts, and departmental documentation.",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "98b1047918763bf4",
+    "title": "Bilingual Administrative & Office Assistant",
+    "company": "Bilingual Source",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4502237394",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4502237394"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "f6530f2a7a32d302",
+    "title": "Project Administrative Assistant",
+    "company": "AtkinsRéalis",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4502236775",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4502236775"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4502236775 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "84d005e9e4a3fe62",
+    "title": "Office Coordinator",
+    "company": "Veeda AI",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4501792846",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4501792846"
+    ],
+    "posted_date": "2026-12-13",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4501792846 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Language requirement: check whether French is mandatory",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 29.53–34.75 / hourly",
+    "evidence": "Salary: $29.53 - $34.75 Per hour\\ \\*Indicates the salary listed as per the OPSEU Collective Agreement. You'll use your organizational skills, attention to detail, and customer service experience to provide accurate information, maintain program records, and manage multiple priorities. Collaborative team**: Work with experienced colleagues in a supportive and collaborative environment",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "3527c6931a36f6c2",
+    "title": "Driver Program Administrative Clerk",
+    "company": "Ministry Of Transportation Ontario",
+    "location": "Toronto, ON, Canada",
+    "url": "https://www.gojobs.gov.on.ca/Preview.aspx?JobID=245804&Language=English",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=faa8003e24df71db",
+      "https://www.gojobs.gov.on.ca/Preview.aspx?JobID=245804&Language=English"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 19.00 / hourly",
+    "evidence": "Minimum 1 year of experience in logistics, dispatch, or freight coordination $19.00/hour to start, with room to grow as you take on more responsibility Qualified candidates will be contacted for an interview. Cargobolt Logistics is an equal opportunity employer - we welcome application fom all qualified candidates. Pay: From $19.00 per hour",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "5d3c89e6200b1cdf",
+    "title": "Dispatch Clerk",
+    "company": "CARGOBOLT LOGISTICS INC.",
+    "location": "Mississauga, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=99d079e0e88d0a91",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=99d079e0e88d0a91"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 18.45 / hourly",
+    "evidence": "Qualifications Experience in a retail environment is an asset",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "f80e9203fdd95883",
+    "title": "Stock Clerk - 1-Day Inventory",
+    "company": "Bulk Barn",
+    "location": "Toronto, ON, Canada",
+    "url": "https://jobs.dayforcehcm.com/en-US/bulkbarn/CorporateStores/jobs/36015",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=7fa12d178a4f6c9a",
+      "https://jobs.dayforcehcm.com/en-US/bulkbarn/CorporateStores/jobs/36015"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 6,316.20–6,719.32 / monthly",
+    "evidence": "Hiring salary range: $3,158.10 - $3,359.66 / bi-weekly Experience: Requires experience with the organization, work programs, practices, procedures and standards relative records maintenance. Requires experience with invoicing, time reporting and procurement card statements and receipts. Requires experience with spreadsheet software to perform basic mathematical, tracking, verification and logging functions.",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "7bf8ab7a5474bb8b",
+    "title": "Station Services Support Clerk",
+    "company": "Hydro One",
+    "location": "Burlington, ON, Canada",
+    "url": "https://jobs.hydroone.com/job/Burlington-Station-Services-Support-Clerk-ON/1291857647",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=dad7ec9d9e0cdff9",
+      "https://jobs.hydroone.com/job/Burlington-Station-Services-Support-Clerk-ON/1291857647"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "QUALIFICATIONS 2 years of relevant previous administrative experience required. Experience working in an acute care hospital preferred. Experience coordinating patient bookings appointments preferred.",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "86e109fea7f6a00d",
+    "title": "Unit Clerk II (Outpatient Mental Health)",
+    "company": "Michael Garron Hospital",
+    "location": "Toronto, ON, Canada",
+    "url": "https://indeed.njoyn.com/cl3/xweb/XWeb.asp?JobID=J1226-0401",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=e58bef7e4cbafeb3",
+      "https://indeed.njoyn.com/cl3/xweb/XWeb.asp?JobID=J1226-0401"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 18.00–18.50 / hourly",
+    "evidence": "Knowledge, Experience & Education Minimum 1-year prior office experience, in a customer service role. Job Type: Full-time Pay: $18.00-$18.50 per hour",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "f52159f0ae041669",
+    "title": "Order Desk / Receivables Clerk",
+    "company": "DAIRY MAX",
+    "location": "Mississauga, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=763adf6868ddfd7d",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=763adf6868ddfd7d"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "CAD 27.60–28.89 / hourly",
+    "evidence": "Experience Preferred: Experience with inventory, retail management, warehouse operations, or supply chain work is helpful, as are familiarity with demand planning, negotiation, forklift operations, and data analysis tools. Pay: $27.60-$28.89 per hour",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "fe2bf06c9f7b9e0a",
+    "title": "Inventory Clerk",
+    "company": "The Redo Collective",
+    "location": "Toronto, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=253307f0c89318b1",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=253307f0c89318b1"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Remote claimed by source: confirm Ontario eligibility and office visits"
+    ],
+    "salary": "CAD 15.00–25.00 / hourly",
+    "evidence": "We believe in high-trust collaboration and value each person's unique skills, perspectives and experiences. Ontario**: 3rd Shift (100% Remote) 11:00pm to 7:30am Prior proofreading, editorial, content review, publishing, compliance documentation, or quality assurance experience preferred. French language reading or proofreading experience is a plus, particularly for Ontario-based positions. Ontario:** **CAD $15.00 - $25.00 per hour**, plus applicable shift differential.",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "38a7c22a5ff5e587",
+    "title": "Document Review Specialist - 3rd Shift",
+    "company": "Toppan Merrill",
+    "location": "Toronto, ON, Canada",
+    "url": "https://toppanmerrill.wd5.myworkdayjobs.com/en-US/Toppan_Merrill/job/Toronto-CAN/Document-Review-Specialist---3rd-Shift_R35575",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=ab8a21f0a3a6c4eb",
+      "https://toppanmerrill.wd5.myworkdayjobs.com/en-US/Toppan_Merrill/job/Toronto-CAN/Document-Review-Specialist---3rd-Shift_R35575"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='toppanmerrill.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/Toppan_Merrill/job/Toronto-",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Experience requirement: review the stated years carefully",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 47.29–59.26 / hourly",
+    "evidence": "Education and Experience- At least 7 years of experience in the document, records or information or knowledge management field is required. Duration: Contract (Fixed Term), 6 month(s)Hours of Work: Full time, 36.25 hours per weekCompensation Group:Ontario Public Service Employees UnionCompensation Range :$47.29 - $59.26Posting Date: 12-14-2026",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "0fd2aece5c3cd072",
+    "title": "Document and Records Management Specialist",
+    "company": "Public Health Ontario",
+    "location": "Toronto, ON, Canada",
+    "url": "https://publichealthontario.wd10.myworkdayjobs.com/en-US/PHOCareerSite/job/Toronto-661-University/Document-and-Records-Management-Specialist_JR102515-1",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=330032bc296f6738",
+      "https://publichealthontario.wd10.myworkdayjobs.com/en-US/PHOCareerSite/job/Toronto-661-University/Document-and-Records-Management-Specialist_JR102515-1"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "deadline": "2026-12-25",
+    "employer_posted_date": "2026-12-14",
+    "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 60,400.00–72,500.00 / yearly",
+    "evidence": "Minimum Qualifications 2+ years of experience in order management, customer support, or a related function Experience working with ERP systems (SAP preferred) and CRM tools The expected compensation for this role includes a base salary of $60,400 to $72,500 per year. Final compensation will be dependent on several factors including experience, skills, and education.",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "045435057eff102c",
+    "title": "Customer Support Specialist",
+    "company": "Electrolux",
+    "location": "Mississauga, ON, Canada",
+    "url": "https://career.electroluxgroup.com/global/en/job/EISAGLOBALJR82989EXTERNALENGLOBAL/Customer-Support-Specialist",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=e2395c9a4d6615e4",
+      "https://career.electroluxgroup.com/global/en/job/EISAGLOBALJR82989EXTERNALENGLOBAL/Customer-Support-Specialist"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='career.electroluxgroup.com', port=443): Max retries exceeded with url: /global/en/job/EISAGLOBALJR82989EXTERNALENG",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Language requirement: check whether French is mandatory",
+      "Experience requirement: review the stated years carefully"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Participate in the analysis, design, testing, and implementation of regulatory or contractual changes tied to SIM and IOE planning and scheduling in Crew Management systems. Qualifications A college degree or additional equivalent experience in airline operations 3+ years of experience in airline operations, crew or training scheduling, data analysis and reporting, or a related field. Crew Scheduling experience is an asset.",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "4f6506371b8ff2a6",
+    "title": "Training Scheduling Process and Documentation Administrator",
+    "company": "Air Canada",
+    "location": "Toronto, ON, Canada",
+    "url": "https://careers.aircanada.com/ca/en/job/AIPACICA40688EXTERNALENCA/Training-Scheduling-Process-and-Documentation-Administrator",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=a1abead84c8ecc12",
+      "https://careers.aircanada.com/ca/en/job/AIPACICA40688EXTERNALENCA/Training-Scheduling-Process-and-Documentation-Administrator"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Experience requirement: review the stated years carefully",
+      "Employment type not established"
+    ],
+    "salary": "CAD 92,000.00–126,500.00 / yearly",
+    "evidence": "Qualifications: 1-3 years of experience in technical writing, documentation, knowledge management, business systems, or related fields, including internships and relevant coursework. Experience with documentation or wiki tools such as Confluence, Notion, or Google Docs. Experience with diagramming tools like Lucid, Miro, or Visio. Experience using AI tools such as ChatGPT or Claude for content creation or editing.",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "fc82979f3dd71f30",
+    "title": "Systems Documentation Associate",
+    "company": "Okta",
+    "location": "Toronto, ON, Canada",
+    "url": "https://grnh.se/6h83c6gp1us",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=e3fb11355bef5e20",
+      "https://grnh.se/6h83c6gp1us"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Experience requirement: review the stated years carefully"
+    ],
+    "salary": "CAD 108,700.00–158,700.00 / yearly",
+    "evidence": "We offer a flexible, hybrid work experience where employees work from the office and virtually depending on the type of work they are doing and who they are working with. 7+ years of experience delivering enterprise applications, cloud platforms, and integration solutions. Hands-on experience with Enterprise Document Management (DMS) and Enterprise Content Management (ECM) platforms. Proven experience leading large-scale document migrations, repository onboarding, metadata management, and data reconciliation initiatives. Experience developing APIs, microservices, event-driven solutions, and enterprise integrations with platforms such as Guidewire, Salesforce, and ServiceNow.",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "f38ed36fcbc5006d",
+    "title": "Tech Lead-Document Management Platform",
+    "company": "Definity",
+    "location": "Toronto, ON, Canada",
+    "url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/9559",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=959373dba8ed597e",
+      "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/9559"
+    ],
+    "posted_date": "2026-12-12",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 60,000.00–75,000.00 / yearly",
+    "evidence": "With more than $55 billion in assets under administration and offices across the country, Wellington-Altus identifies with successful, entrepreneurial advisors, and their high-net-worth clients. Participate in continuous improvement initiatives focused on enhancing service delivery, productivity, and the overall stakeholder experience. A degree or diploma in business, finance, economics, or a similar field of study; or otherwise, equivalent combination of education & experience. 2+ years’ experience with registration is an asset Experience in the wealth management and insurance agency is an asset",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "f39d2a4b22fd793e",
+    "title": "Administrative Assistant, Registrations",
+    "company": "Wellington-Altus Private Wealth Inc.",
+    "location": "Toronto, ON, Canada",
+    "url": "https://recruiting.ultipro.ca/WEL5000WLAP/JobBoard/7ec8ee0e-5cdd-4b4d-b008-fe41c13ddc8b/OpportunityDetail",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=81fa25547fd92138",
+      "https://recruiting.ultipro.ca/WEL5000WLAP/JobBoard/7ec8ee0e-5cdd-4b4d-b008-fe41c13ddc8b/OpportunityDetail"
+    ],
+    "posted_date": "2026-12-11",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 403",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Communications and marketing",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified",
+      "Language requirement: check whether French is mandatory",
+      "Experience requirement: review the stated years carefully",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 79,400.00–104,300.00 / yearly",
+    "evidence": "This is a 12-month contract opportunity and will report to the Manager, VSCLOC. Job Title:** Consultant, Campaign Operations – 12 Month Contract/Acting Hiring Range** : $79,400 - $104,300 The salary offered will be determined based on the candidate’s experience, knowledge, skills, and qualifications, as well as internal equity considerations. 3 to 5 years of relevant experience",
+    "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
+    "id": "e6ac25e1ddaee4fb",
+    "title": "Consultant, Campaign Operations - 12 Month Contract/Acting",
+    "company": "Toyota Canada",
+    "location": "Scarborough, ON, Canada",
+    "url": "https://toyota.wd503.myworkdayjobs.com/en-US/Toyota_CA/job/Toyota-Canada-Inc---Head-Office/Consultant--Campaign-Operations---12-Month-Contract-Acting_10341561",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=0c2abbfc1fb082ba",
+      "https://toyota.wd503.myworkdayjobs.com/en-US/Toyota_CA/job/Toyota-Canada-Inc---Head-Office/Consultant--Campaign-Operations---12-Month-Contract-Acting_10341561"
+    ],
+    "posted_date": "2026-12-09",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='toyota.wd503.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/Toyota_CA/job/Toyota-Canada-Inc-",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Communications and marketing",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified"
+    ],
+    "salary": "CAD 22.00 / hourly",
+    "evidence": "Hands-on experience creating images and/or short videos with AI tools (e.g., ChatGPT, Midjourney, Adobe Firefly, Canva, CapCut, Runway) Previous marketing or digital support experience is an asset Experience with design and video editing software (Adobe Photoshop, Premiere Pro, After Effects or similar) Gain experience on a variety of marketing projects across different industries Send your resume with a short cover letter about your social media experience and why you’re a great fit for the role.",
+    "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
+    "id": "86005f6cc9f00981",
+    "title": "Marketing Department Assistant - In Office",
+    "company": "Vestra Inet",
+    "location": "Concord, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=429a7dcb2eab6844",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=429a7dcb2eab6844"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Communications and marketing",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
+    "id": "d4651ef8ea9a5f7d",
+    "title": "Communications and Social Media Assistant",
+    "company": "Historica Canada",
+    "location": "Greater Toronto Area, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4500021038",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4500021038"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Communications and marketing",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
+    "id": "46dbe9b8bb13af45",
+    "title": "Marketing & Events Coordinator",
+    "company": "Snaplii",
+    "location": "Etobicoke, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4501731901",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4501731901"
+    ],
+    "posted_date": "2026-12-12",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4501731901 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Communications and marketing",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
+    "id": "9befb2aeff8bbeba",
+    "title": "Digital Marketing Coordinator",
+    "company": "Arbor Memorial Inc.",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4501048396",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4501048396"
+    ],
+    "posted_date": "2026-12-10",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4501048396 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Communications and marketing",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Language requirement: check whether French is mandatory",
+      "Experience requirement: review the stated years carefully"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Qualifications 2-4 years of experience in a marketing B2B or professional services marketing background (agency, consulting, financial services). Paid ads experience. Work your way: enjoy flexibility, inspiring and friendly spaces, with up to 100 remote days per year. Base salary between 65,000-70,000 CAD annually with high earning potential in bonuses, benefits, etc.",
+    "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
+    "id": "0deb51fb8e8d5d68",
+    "title": "Marketing Coordinator",
+    "company": "Ayming",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4492464515",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4492464515"
+    ],
+    "posted_date": "2026-12-10",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4492464515 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Legal support",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed",
+      "Check law-clerk credential requirements"
+    ],
+    "salary": "CAD 93,000.00–130,000.00 / yearly",
+    "evidence": "As an international law firm with offices in Canada, the U.K., Europe, the Middle East, and Asia, we’re proud to recruit and retain top talent who bring energy, insight, and a singular focus on delivering exceptional experiences – for our clients and each other. This individual will primarily provide support to lawyers in the Lending practice area within our Real Estate and Banking Department on a 20-month contract. QUALIFICATIONS At least five (5) plus years of experience in financial services and / or commercial real estate Experience with Teraview, PPSA",
+    "match_reason": "Title aligns with the legal support search; requirements need individual review",
+    "id": "906fbd8861318881",
+    "title": "Law Clerk - Lending (20 Month Contract)",
+    "company": "Gowling WLG",
+    "location": "Toronto, ON, Canada",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=12470",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=feca5b81522e9942",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=12470"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Language requirement: check whether French is mandatory"
+    ],
+    "salary": "CAD 17.95–20.00 / hourly",
+    "evidence": "VC Lawyers (Vaturi & Cho LLP) is hiring a full-time **Bilingual Legal Administrative Assistant** for the personal injury team at our North York office. Experience with customers or clients, office experience, or experience in a law firm, a clinic or an insurance office is a plus but not required. Pay: $17.95-$20.00 per hour",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "ace93cb9696f3ee7",
+    "title": "Bilingual Legal Administrative Assistant (Korean and English)",
+    "company": "VATURI & CHO LLP",
+    "location": "North York, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=7511efbfdedc4962",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=7511efbfdedc4962"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Legal support",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Language requirement: check whether French is mandatory",
+      "Experience requirement: review the stated years carefully",
+      "Check law-clerk credential requirements"
+    ],
+    "salary": "CAD 55,000.00–72,000.00 / yearly",
+    "evidence": "As an international law firm with offices in Canada, the U.K., Europe, the Middle East, and Asia, we’re proud to recruit and retain top talent who bring energy, insight, and a singular focus on delivering exceptional experiences – for our clients and each other. QUALIFICATIONS A minimum of 3 years of experience working in personal injury, medical defence, insurance defence or related practice area is required. Experience reviewing large volumes of medical documents; Parental leave top-up for 26 weeks (after 12 months of full-time employment)",
+    "match_reason": "Title aligns with the legal support search; requirements need individual review",
+    "id": "59b46605e3be8c00",
+    "title": "Law Clerk - Insurance Defence",
+    "company": "Gowling WLG",
+    "location": "Toronto, ON, Canada",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=12442",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=2e97eac6ed444d69",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=12442"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Legal support",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 45,000.00–65,000.00 / yearly",
+    "evidence": "Qualifications and Responsibilities: Experience with ACL, Primafact, Tracument, GhostPractice, Outlook are an asset. Job Types: Full-time, Permanent Pay: $45,000.00-$65,000.00 per year Experience:",
+    "match_reason": "Title aligns with the legal support search; requirements need individual review",
+    "id": "a74206e4fb130779",
+    "title": "Legal Assistant / EA to a Partner - Personal Injury",
+    "company": "Howie Sacks & Henry LLP",
+    "location": "Toronto, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=9a1df2cbbcd22841",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=9a1df2cbbcd22841"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Records and documents",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified",
+      "Experience requirement: review the stated years carefully",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 60,000.00–90,000.00 / yearly",
+    "evidence": "We are seeking an experienced and detail-oriented Commercial Litigation Law Clerk to join our team full-time in our Vaughan office. Remote or hybrid arrangements are not available. Qualifications Minimum of 3 years of Canadian litigation experience. Experience handling recovery, collections, or insolvency/enforcement files for Canadian banks or financial institutions is a significant asset.",
+    "match_reason": "Title aligns with the records and documents search; requirements need individual review",
+    "id": "721c9019183b598d",
+    "title": "Litigation Clerk (min 3 years of experience)",
+    "company": "Lee, Bowden, Nightingale LLP",
+    "location": "Woodbridge, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=974150b6facb19d7",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=974150b6facb19d7"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Programs and community",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Qualifications/Skills Previous experience working on the LiFT, BoneTape, Hip Team, and COMPACT trials; Previous experience with/knowledge of research regulations (ICH-GCP, TCPS2, N2 SOPs, Health Canada Div 5).",
+    "match_reason": "Title aligns with the programs and community search; requirements need individual review",
+    "id": "80cee0bde6473559",
+    "title": "Research Assistant (SRI) - Evaluative Clinical Sciences - Casual 2026-19577",
+    "company": "Sunnybrook Health Sciences Centre",
+    "location": "Toronto, ON, Canada",
+    "url": "https://sunnybrook.ca/join-our-team/current-opportunities?JobId=16352",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=b17c940071a36f22",
+      "https://sunnybrook.ca/join-our-team/current-opportunities?JobId=16352"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Programs and community",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Qualifications/Skills Previous experience working on “Long-term and Short-term Clinical Outcomes Following the Spinous Process Split Approach for Lumbar Decompression: A Comparative Cohort Study”; Previous experience with/knowledge of research regulations (ICH-GCP, TCPS2, N2 SOPs, Health Canada Div 5).",
+    "match_reason": "Title aligns with the programs and community search; requirements need individual review",
+    "id": "bc68f7230c7ea276",
+    "title": "Clinical Research Assistant (SRI) - Evaluative Clinical Sciences - Casual 2026-19587",
+    "company": "Sunnybrook Health Sciences Centre",
+    "location": "Toronto, ON, Canada",
+    "url": "https://sunnybrook.ca/join-our-team/current-opportunities?JobId=16360",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=f317d64d73ea7697",
+      "https://sunnybrook.ca/join-our-team/current-opportunities?JobId=16360"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Programs and community",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Driving mentioned: check whether required or preferred"
+    ],
+    "salary": "CAD 18.95 / hourly",
+    "evidence": "Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Must have a completed an Animal/Wildlife Nutrition course (preferably enrolled in/or graduate of a Nutrition or Animal related program of study), or the equivalent amount of training and related experience. Must have a minimum of 6 months of proven related experience in the same or similar position. Experience working in inclement weather conditions.",
+    "match_reason": "Title aligns with the programs and community search; requirements need individual review",
+    "id": "5956b46f85e71c6e",
+    "title": "Seasonal Browse Program Assistant",
+    "company": "Toronto Zoo",
+    "location": "Toronto, ON, Canada",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=577415",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=64e386754787667c",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=577415"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "f2e5fbb17631f372",
+    "title": "Adjoint administratif ou adjointe administrative aux ressources humaines",
+    "company": "CIRO / OCRI",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4502286241",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4502286241"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Programs and community",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "This position also provides the necessary experience for individuals who are working towards obtaining their necessary qualifications to be Program Instructors. Qualifications Experience playing Badminton. Previous experience working with children and adults in an instructional sports, arts and leisure setting.",
+    "match_reason": "Title aligns with the programs and community search; requirements need individual review",
+    "id": "8308645c610c8809",
+    "title": "Badminton Program Assistant - Aaniin Community Centre",
+    "company": "City of Markham",
+    "location": "Markham, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4501993541",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4501993541"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Programs and community",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "This position also provides the necessary experience for individuals who are working towards obtaining their necessary qualifications to be Program Instructors. Qualifications Experience playing Soccer . Previous experience working with children and adults in an instructional sports, arts and leisure setting.",
+    "match_reason": "Title aligns with the programs and community search; requirements need individual review",
+    "id": "6c034e7aac84b178",
+    "title": "Soccer Program Assistant - Aaniin Community Centre",
+    "company": "City of Markham",
+    "location": "Markham, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4501992751",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4501992751"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "b40b78a78a2216a6",
+    "title": "Project Administrative Assistant",
+    "company": "AtkinsRéalis",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4502241659",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4502241659"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4502241659 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Permanent Full Time At IPC, the Client Experience Specialist role is designed to support both Advisors and clients effectively. This role is essential to maintaining efficient daily operations, delivering a high-quality client experience, and ensuring compliance with regulatory and organizational standards. You will support Advisors and contribute to exceptional client experiences through a variety of responsibilities, including: Prior experience in an Advisor support role in a Financial Services firm is an asset.",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "7a666da448b10123",
+    "title": "Client Service Associate",
+    "company": "Canada Life",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4500518410",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4500518410"
+    ],
+    "posted_date": "2026-12-11",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Programs and community",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the programs and community search; requirements need individual review",
+    "id": "0829639f22055ea6",
+    "title": "BOMA BEST Program Coordinator",
+    "company": "BOMA Canada",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4499384747",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4499384747"
+    ],
+    "posted_date": "2026-12-10",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 18.15–18.30 / hourly",
+    "evidence": "We're proud to create unforgettable experiences for our customers by taking them through the Spence Experience. As a member of customer service team at Spence, you embody our culture and values by providing an exceptional customer experience. Most importantly you ensure our customers are top priority and are all given the full Spence experience. Whether your experience comes from the restaurant industry, reception, retail, or hospitality, if you excel in environments that prioritize customer satisfaction and aim to turn every customer into a raving fan of Spence, this position is",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "6b40b364b5e959a8",
+    "title": "Part Time Customer Service Associate",
+    "company": "Spence Diamonds",
+    "location": "Mississauga, ON, Canada",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=971954",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=e6e227d0e48e3781",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=971954"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 40,000.00–45,000.00 / yearly",
+    "evidence": "Customer Experience Representative Join Us and Help Shape Exceptional Customer Experiences We’re looking for a Customer Experience Representative who is passionate about delivering memorable experiences for every customer. While experience is an asset, what matters most is your enthusiasm, warmth, and ability to connect meaningfully with people. Experience is helpful but not required—we value personality and motivation above all",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "b9b4aefec9743447",
+    "title": "Customer Service Representative",
+    "company": "A1 Air Conditioning & Heating",
+    "location": "Oakville, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=f4a41f85c847c80c",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=f4a41f85c847c80c"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "CAD 19.92 / hourly",
+    "evidence": "This role handles high-volume written and phone-based transaction requests while ensuring accuracy, professionalism, and seamless customer experience. Support customer retention by delivering consistent, high-quality service experiences Minimum 1 year of customer service experience in a high-volume environment (e.g., call center, retail) preferred The Company will consider qualified applicants with arrest or conviction records for employment in accordance with the California Fair Chance Act, the Los Angeles County Fair Chance Ordinance for Employers and the City of Los Angeles Fair Chance Initiative for Hiring, and other local ordinance, as applicable.",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "6f63f96dba058c2c",
+    "title": "Temporary Customer Service Representative - Manulife Centre (Morning)",
+    "company": "Impark",
+    "location": "Toronto, ON, Canada",
+    "url": "https://reimaginedcareers.pinpointhq.com/postings/f94c0100-5482-4bc3-8009-d7d9c7b5c02b",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=2b5d0cbe92c10eb6",
+      "https://reimaginedcareers.pinpointhq.com/postings/f94c0100-5482-4bc3-8009-d7d9c7b5c02b"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "deadline": "2026-12-20",
+    "employer_posted_date": "2026-12-14",
+    "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 40,000.00–45,000.00 / yearly",
+    "evidence": "Looking for qualified and dedicated Customer Service Representatives to assist our operation team in servicing our expanding customer base in a busy warehouse distribution facility. Job Types: Full-time, Permanent Pay: $40,000.00-$45,000.00 per year",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "dc096a12db518ca1",
+    "title": "Customer Service Representative",
+    "company": "Oceanland Distribution Services Ltd",
+    "location": "Mississauga, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=d119837363c78eb6",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=d119837363c78eb6"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "CAD 37,000.00–44,000.00 / yearly",
+    "evidence": "We are looking for:** 5 Full-Time Customer Service Representatives, Operations Hiring Salary Range:** The salary for this role ranges from $37,000 to $44,000 per year, depending on your skills and experience. On top of a competitive base salary, we support rest and overall wellness through generous paid time off for vacation, personal and sick days. Qualifications six months of experience in a Call Centre and/or Customer Service Environment.",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "2eeb44d33bf0d225",
+    "title": "Customer Service Representative",
+    "company": "Circle of Care, Sinai Health",
+    "location": "Toronto, ON, Canada",
+    "url": "https://jobs.dayforcehcm.com/en-US/circleofcare/CANDIDATEPORTAL/jobs/4486",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=6838d811a0e73238",
+      "https://jobs.dayforcehcm.com/en-US/circleofcare/CANDIDATEPORTAL/jobs/4486"
+    ],
+    "posted_date": "2026-12-11",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified",
+      "Language requirement: check whether French is mandatory"
+    ],
+    "salary": "CAD 50,000.00–60,000.00 / yearly",
+    "evidence": "Build strong customer relationships by consistently going the extra mile and delivering an exceptional service experience Minimum 2 years of customer service experience; call centre experience is an asset The salary range for this position is $50,000 to $60,000 annually. Factors that will be considered when extending an offer include but are not limited to education experience, relevant skills, and alignment with market data. $50,000 to $60,000",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "97bcead2818d2de6",
+    "title": "Customer Service Representative",
+    "company": "Miele",
+    "location": "Vaughan, ON, Canada",
+    "url": "https://miele.wd3.myworkdayjobs.com/en-US/miele-jobs/job/Vaughan/Customer-Service-Representative_R5212",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=64c568f2cfc0d80b",
+      "https://miele.wd3.myworkdayjobs.com/en-US/miele-jobs/job/Vaughan/Customer-Service-Representative_R5212"
+    ],
+    "posted_date": "2026-12-08",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "deadline": null,
+    "employer_posted_date": "2026-12-08",
+    "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "cd60fc8ea1991e78",
+    "title": "Customer Support Specialist",
+    "company": "Electrolux Group",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4502267487",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4502267487"
+    ],
+    "posted_date": "2026-12-15",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "157360c5f60def8b",
+    "title": "Customer Experience Representative",
+    "company": "SUNPAN",
+    "location": "Scarborough, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4501295395",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4501295395"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Language requirement: check whether French is mandatory",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "89be96239a61c831",
+    "title": "Bilingual Customer Service Representative (In-bound)",
+    "company": "Bilingual Source",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4502230548",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4502230548"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4502230548 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified",
+      "Salary unit inconsistent: verify in posting"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Education and Experience 2-3 years Call Center Experience This is a full-time position requiring 40 hours per week with a rotating shift schedule Paymentus will endeavor to provide reasonable accommodations to otherwise qualified job applicants and employees with known physical or mental disabilities, unless doing so would impose an undue hardship on the Company or pose a direct threat of substantial harm to the employee or others.",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "d68d92c918d10c9c",
+    "title": "Customer Service Representative",
+    "company": "Paymentus",
+    "location": "Richmond Hill, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4502207129",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4502207129"
+    ],
+    "posted_date": "2026-12-14",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "At Maersk, we are committed to delivering world-class logistics and supply chain solutions while creating exceptional customer experiences. Customer Experience Consultant Take ownership of the overall customer experience. Logistics, Call center experience, and French is a plus $60,000.00 - $65,000.00\\",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "413ae85c539a3ffa",
+    "title": "Customer Experience Consultant - Lead Logistics",
+    "company": "A.P. Moller - Maersk",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4501555534",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4501555534"
+    ],
+    "posted_date": "2026-12-12",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "other",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Employment type not established"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Minimum High School Diploma, Customer Service experience an asset Microsoft Excel experience preferred Salary range of $50,000 to $52,500/year All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, status as a protected veteran or any other characteristic protected under applicable federal, state, or local law.",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "d45c663b62076f2b",
+    "title": "Customer Service Representative",
+    "company": "Ash Grove Cement Company",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4499565529",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4499565529"
+    ],
+    "posted_date": "2026-12-12",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4499565529 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Priority",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "The team partners with Sales, Production, Planning, Supply Chain, Purchasing, Engineering, Quality, and Shipping to manage customer needs, support on-time fulfillment, and improve the customer experience. Use your knowledge of manufacturing schedules, inventory, logistics, shipping, forecasting, customer contracts, and bills of material to effectively communicate to customers and internal stakeholders to craft solutions. Who You Are (Basic Qualifications) 4 or more years of experience in customer service, inside sales, order management, or account support involving order processing, customer communication, and issue resolution Experience managing customer orders, quotations, pricing, order changes,",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "ddec1588b5a7ca66",
+    "title": "Customer Service Specialist",
+    "company": "Molex",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4499105080",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4499105080"
+    ],
+    "posted_date": "2026-12-11",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "fulltime",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Commute review: transit from Brampton not verified",
+      "Language requirement: check whether French is mandatory"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Post-secondary education in a related field or commensurate work experience Past customer service and/or sales experience is preferred This is a regular, full-time position with a salary range of $42,270 - $55,000 per annum. The starting salary will be based on the successful candidate’s competencies, including but not limited to experience, education and performance related to this role.",
+    "match_reason": "Title aligns with the client services search; requirements need individual review",
+    "id": "38171c8f734d2c47",
+    "title": "Bilingual Customer Service Representative",
+    "company": "BGIS",
+    "location": "Markham, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4474983575",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4474983575"
+    ],
+    "posted_date": "2026-12-09",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified"
+  },
+  {
+    "category": "Communications and marketing",
+    "tier": "Priority",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "The Facilities & Services portfolio includes the operation and stewardship of over $6 billion in physical assets at the St. Your responsibilities will include: Developing and implementing integrated communication plans to support high-profile University initiatives and issues Building and strengthening relationships with stakeholders and partners of strategic importance Liaising with clients to understand business priorities and support communication activities Creating and/or editing original, published content and materials Writing and editing targetedcommunications to support strategic initiatives Overseeing and implementing website enhancement activities to support project/program goals and objectives Maintaining information on",
+    "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
+    "id": "56c361c2023dbc68",
+    "title": "Communications Officer",
+    "company": "University of Toronto",
+    "location": "Toronto, ON, Canada",
+    "url": "https://jobs.utoronto.ca/job/Toronto-Communications-Officer-ON/608943217",
+    "urls": [
+      "https://jobs.utoronto.ca/job/Toronto-Communications-Officer-ON/608943217"
+    ],
+    "posted_date": null,
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "University of Toronto"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Qualifications Required: Education University Degree or an equivalent combination of education and experience. Experience Minimum five (5) years of substantial and progressively responsible management-related experience and knowledge of planning, and management of academic scheduling, test or exam services that support student success of diverse students with varying needs. Experience and ability to apply management principles, practices and techniques to ensure the effective administration of the unit and to ensure institutional goals are achieved. Fiscal and budget management knowledge and experience including the ability to establish, implement, monitor and analyze financial",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "eca3816552eaa9a5",
+    "title": "Assistant Registrar, Academic Scheduling & Examination Management",
+    "company": "University of Toronto",
+    "location": "Mississauga, ON, Canada",
+    "url": "https://jobs.utoronto.ca/job/Mississauga-Assistant-Registrar%2C-Academic-Scheduling-&-Examination-Management-ON/608974617",
+    "urls": [
+      "https://jobs.utoronto.ca/job/Mississauga-Assistant-Registrar%2C-Academic-Scheduling-&-Examination-Management-ON/608974617"
+    ],
+    "posted_date": null,
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "University of Toronto"
+    ],
+    "status": "Unverified"
+  },
+  {
+    "category": "Communications and marketing",
+    "tier": "Priority",
+    "employment": "Unspecified",
+    "flags": [
+      "Check required experience and software skills against your résumé"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "Your responsibilities will include: Developing and implementing social media operational procedures and best practices that support strategic objectives Developing and implementing marketing plans to promote programs, events and/or initiatives that support strategic objectives Creating and maintaining presence on social media platforms Advising clients, including other units and the dean, on social media strategiesand planningactivities Advising on strategies to maximize social media presence and growth Preparing schedules for the release of pre-planned social media content Advising on social media trends and platforms to enhance digital communication strategies Tracking and monitoring social",
+    "match_reason": "Title aligns with the communications and marketing search; requirements need individual review",
+    "id": "df831d8ca678a638",
+    "title": "Digital Communications and Social Media Specialist (Term)",
+    "company": "University of Toronto",
+    "location": "Toronto, ON, Canada",
+    "url": "https://jobs.utoronto.ca/job/Toronto-Digital-Communications-and-Social-Media-Specialist-%28Term%29-ON/608951317",
+    "urls": [
+      "https://jobs.utoronto.ca/job/Toronto-Digital-Communications-and-Social-Media-Specialist-%28Term%29-ON/608951317"
+    ],
+    "posted_date": null,
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "University of Toronto"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-15T05:58:31-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-15T05:58:31-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / casual / part-time — check details",
+    "flags": [
+      "Check required experience and software skills against your résumé",
+      "Fallback employment: renewal or conversion not assumed"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "office space, workstations, fob access, internet access, email accountsand other IT services) Troubleshooting and resolving routine issues related to spacing and IT; liaising with IIT to ensure equipment is properly maintained, recorded and decommissioned Maintaining a list of contacts Maintaining adatabase Determining logistical details and activities for events and/or programming Recording expenses on a single account, logging subscription payments into the online Dictionary of Old English Store, ensuring accuracy of information Assigning and checking the work of work-study students Essential Qualifications: Advanced College Diploma (3 years) or acceptable combination of",
+    "match_reason": "Title aligns with the administration search; requirements need individual review",
+    "id": "f85bcdf8c7a67b69",
+    "title": "Administrative Assistant, DOE (Term, 40% FTE)",
+    "company": "University of Toronto",
+    "location": "Toronto, ON, Canada",
+    "url": "https://jobs.utoronto.ca/job/Toronto-Administrative-Assistant%2C-DOE-%28Term%2C-40-FTE%29-ON/608843717",
+    "urls": [
+      "https://jobs.utoronto.ca/job/Toronto-Administrative-Assistant%2C-DOE-%28Term%2C-40-FTE%29-ON/608843717"
+    ],
+    "posted_date": null,
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-15T05:58:31-05:00",
+    "last_seen": "2026-12-15T05:58:31-05:00",
+    "sources": [
+      "University of Toronto"
+    ],
+    "status": "Unverified"
   }
 ]
