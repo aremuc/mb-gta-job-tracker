@@ -1,6 +1,6 @@
 # Archive
 
-[Home](../README.md) · Updated 2026-12-16T01:46:22-05:00
+[Home](../README.md) · Updated 2026-12-16T16:54:37-05:00
 
 | Role / employer | Location | Pay | Posted | Age | Status | Apply |
 |---|---|---|---|---|---|---|
@@ -103,6 +103,8 @@
 | Graduate Office Assistant — University of Toronto | Toronto, ON, Canada | Not disclosed / not extracted | Unknown | — | Closed | <a href="https://jobs.utoronto.ca/job/Toronto-Graduate-Office-Assistant-ON/607744317"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Administrative Assistant — Halton Healthcare | Oakville, ON, Canada | CAD 31.15–38.91 / hourly | 2026-11-05 | 41d | Closed | <a href="https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990016658095-administrative-assistant"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Administrative Assistant II, Medical — University Health Network | Toronto, ON, Canada | CAD 26.14–32.67 / hourly | 2026-11-02 | 44d | Closed | <a href="https://forms.uhn.ca/UHNCareers/Home/Posting/744000159150519"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
+| Administrative Assistant II — University Health Network | Toronto, ON, Canada | CAD 25.56–31.95 / hourly | 2026-11-02 | 44d | Closed | <a href="https://forms.uhn.ca/UHNCareers/Home/Posting/744000159223779"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
+| Unit Clerk - Respiratory Day Program and Psychology Services — University Health Network | Toronto, ON, Canada | CAD 27.19–28.71 / hourly | 2026-11-05 | 41d | Closed | <a href="https://forms.uhn.ca/UHNCareers/Home/Posting/744000159886619"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Sport Program Assistant — Maple Leaf Sports &amp; Entertainment | Toronto, ON, Canada | CAD 17.95 / hourly | 2026-11-03 | 43d | Closed | <a href="https://mlse.wd3.myworkdayjobs.com/MLSE/job/Toronto-Ontario/Sport-Program-Assistant_JR0000905"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Customer Service Representative — BMO Financial Group | Toronto, ON, Canada | CAD 35,500.00–55,000.00 / yearly | 2026-11-04 | 42d | Closed | <a href="https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Customer-Service-Representative_R260030803"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Bilingual Customer Support Representative, BMO Insurance — BMO Financial Group | ON, Canada | CAD 37,000.00–70,000.00 / yearly | 2026-11-06 | 40d | Closed | <a href="https://bmo.wd3.myworkdayjobs.com/en-US/External/job/REMOTETELETRAVAIL-ON-CAN/Bilingual-Customer-Support-Representative--BMO-Insurance_R260030697"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
